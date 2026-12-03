@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, redirect
 
 app = Flask(__name__)
 
@@ -50,7 +50,14 @@ def create():
     return render_template('create.html')
 @app.route('/directory')
 def directory():
-    return str(load_links())
+    return render_template('directory.html', links=load_links())
+@app.route('/go/<shortid>')
+def go(shortid):
+    links = load_links()
+    if shortid in links:
+        return redirect(links[shortid])
+    else:
+        return render_template('oops.html', shortid=shortid), 404
 @app.errorhandler(404)
 def page_not_found(error):
     return render_template('404.html'), 404
