@@ -1,0 +1,123 @@
+/* snip - custom styles layered on top of Bootstrap 5 */
+
+:root {
+    --snip-ink: #1b1f3b;
+    --snip-accent: #ff5a5f;
+    --snip-accent-dark: #e04449;
+    --snip-teal: #2ec4b6;
+    --snip-bg: #f7f5f0;
+}
+
+body {
+    background-color: var(--snip-bg);
+    color: var(--snip-ink);
+    font-family: "Space Grotesk", system-ui, sans-serif;
+}
+
+/* Navigation */
+.snip-nav {
+    background-color: var(--snip-ink);
+}
+
+.brand-text {
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+}
+
+.snip-nav .nav-link {
+    font-weight: 600;
+}
+
+.snip-nav .nav-link:hover {
+    color: var(--snip-teal);
+}
+
+/* Hero */
+.hero-logo {
+    width: 96px;
+    height: 96px;
+}
+
+.hero-lead {
+    max-width: 36rem;
+}
+
+.accent {
+    color: var(--snip-accent);
+}
+
+/* Buttons */
+.btn-snip {
+    background-color: var(--snip-accent);
+    border-color: var(--snip-accent);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-snip:hover,
+.btn-snip:focus {
+    background-color: var(--snip-accent-dark);
+    border-color: var(--snip-accent-dark);
+    color: #fff;
+}
+
+/* Cards */
+.snip-card {
+    border: none;
+    border-left: 5px solid var(--snip-teal);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 14px rgba(27, 31, 59, 0.08);
+}
+
+/* Links */
+main a:not(.btn) {
+    color: var(--snip-accent-dark);
+}
+
+code {
+    color: var(--snip-ink);
+    background-color: rgba(46, 196, 182, 0.15);
+    padding: 0.1em 0.35em;
+    border-radius: 0.25rem;
+}
+
+/* Narrow content column (create, directory, results) */
+.narrow {
+    max-width: 44rem;
+}
+
+/* Directory list */
+.link-list li {
+    padding: 0.4rem 0;
+    word-break: break-all;
+}
+
+/* Results page */
+.result-original {
+    word-break: break-all;
+}
+
+.result-short {
+    font-size: 1.4rem;
+    font-weight: 700;
+    word-break: break-all;
+}
+
+/* Error pages */
+.error-page {
+    padding-top: 2rem;
+}
+
+.error-code {
+    font-size: 7rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--snip-teal);
+}
+
+/* Footer */
+.snip-footer {
+    background-color: var(--snip-ink);
+    color: rgba(255, 255, 255, 0.7);
+}

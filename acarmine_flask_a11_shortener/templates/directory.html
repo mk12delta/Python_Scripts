@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Directory{% endblock %}
+
+{% block content %}
+<section class="mx-auto narrow">
+    <h1 class="fw-bold mb-3">Link <span class="accent">directory</span></h1>
+    <p class="text-secondary">
+        Every short link snip has created. Each one opens in a new tab and redirects to the original site.
+    </p>
+
+    <div class="card snip-card mt-4">
+        <div class="card-body p-4">
+            <ul class="link-list mb-0">
+                {% for code, url in links.items() %}
+                    {% set short_url = request.host_url ~ 'go/' ~ code %}
+                    <li>
+                        <a href="{{ short_url }}" target="_blank" rel="noopener">{{ short_url }}</a>
+                        <span class="text-secondary"> &rarr; {{ url }}</span>
+                    </li>
+                {% else %}
+                    <li class="text-secondary">No links yet. <a href="/create">Create one!</a></li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</section>
+{% endblock %}

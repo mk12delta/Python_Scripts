@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Create{% endblock %}
+
+{% block content %}
+<section class="mx-auto narrow">
+    <h1 class="fw-bold mb-3">Snip a <span class="accent">new link</span></h1>
+    <p class="text-secondary">
+        Paste a complete web address below, including the <code>http://</code> or <code>https://</code>
+        at the front. Snip will fold it down into a short code and give you a link you can share.
+    </p>
+
+    <div class="card snip-card mt-4">
+        <div class="card-body p-4">
+            <form action="/create" method="post">
+                <label for="url" class="form-label fw-semibold">Full URL</label>
+                <div class="input-group input-group-lg">
+                    <input type="url" class="form-control" id="url" name="url"
+                           placeholder="https://example.com/a/very/long/path" required>
+                    <button type="submit" class="btn btn-snip">Snip it</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}

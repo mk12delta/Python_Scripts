@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Link Not Found{% endblock %}
+
+{% block content %}
+<section class="text-center error-page">
+    <div class="error-code">Oops!</div>
+    <h1 class="fw-bold mb-3">That short link <span class="accent">doesn't exist.</span></h1>
+    <p class="text-secondary mx-auto hero-lead">
+        We couldn't find a link for the code <code>{{ shortid }}</code>. It may have been mistyped,
+        or it was never created. Why not make a new one?
+    </p>
+    <a href="/create" class="btn btn-snip btn-lg mt-3">Create a short link</a>
+</section>
+{% endblock %}

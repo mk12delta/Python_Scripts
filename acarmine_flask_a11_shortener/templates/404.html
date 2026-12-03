@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Page Not Found{% endblock %}
+
+{% block content %}
+<section class="text-center error-page">
+    <div class="error-code">404</div>
+    <h1 class="fw-bold mb-3">This page got <span class="accent">snipped</span> off.</h1>
+    <p class="text-secondary mx-auto hero-lead">
+        We couldn't find the page you were looking for. It may have been moved, or the address
+        might have a typo in it.
+    </p>
+    <a href="/" class="btn btn-snip btn-lg mt-3">Back to home</a>
+</section>
+{% endblock %}

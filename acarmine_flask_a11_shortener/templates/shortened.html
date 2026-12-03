@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Link Snipped{% endblock %}
+
+{% block content %}
+<section class="mx-auto narrow">
+    <h1 class="fw-bold mb-3">Snipped! <span class="accent">&#9986;</span></h1>
+    <p class="text-secondary">Your short link is ready. Click it to try it out, or copy it to share.</p>
+
+    <div class="card snip-card mt-4">
+        <div class="card-body p-4">
+            <p class="text-uppercase small fw-semibold text-secondary mb-1">Original URL</p>
+            <p class="result-original">{{ original }}</p>
+
+            <p class="text-uppercase small fw-semibold text-secondary mb-1 mt-4">Short URL</p>
+            <p class="result-short mb-0">
+                <a href="{{ short_url }}" target="_blank" rel="noopener">{{ short_url }}</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="mt-4 d-flex gap-2">
+        <a href="/create" class="btn btn-snip">Snip another</a>
+        <a href="/directory" class="btn btn-outline-secondary">View directory</a>
+    </div>
+</section>
+{% endblock %}

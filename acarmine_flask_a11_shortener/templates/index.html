@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="hero text-center mb-5">
+    <img src="{{ url_for('static', filename='images/logo.svg') }}" alt="Snip logo" class="hero-logo mb-4">
+    <h1 class="display-4 fw-bold">Long links, <span class="accent">snipped.</span></h1>
+    <p class="lead text-secondary mx-auto hero-lead">
+        Turn sprawling web addresses into tidy little codes you can share anywhere.
+    </p>
+    <a href="/create" class="btn btn-snip btn-lg mt-3">Snip a link &rarr;</a>
+</section>
+
+<section class="row g-4">
+    <div class="col-md-6">
+        <div class="card snip-card h-100">
+            <div class="card-body">
+                <h2 class="h4">What is snip?</h2>
+                <p>
+                    Snip is a simple URL shortening service. Some web addresses are long and full of
+                    slashes, dashes, numbers, and tracking codes. They're hard to type, ugly to paste
+                    into a message, and easy to break when they wrap onto a second line. Snip takes
+                    any fully-qualified URL and turns it into a short code of eight characters or fewer.
+                    Anyone who visits the short link is sent straight to the original page.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card snip-card h-100">
+            <div class="card-body">
+                <h2 class="h4">How does it work?</h2>
+                <p>
+                    Head over to the <a href="/create">Create</a> page and paste in a full web address,
+                    such as <code>https://example.com/some/really/long/path</code>. Snip strips it down to
+                    its letters and then "folds" those letters together, pair by pair, until only a
+                    short code is left. Your new link looks like <code>/go/abcdefg</code>. Every link
+                    snip has made is listed on the <a href="/directory">Directory</a> page, so you can
+                    always find it again.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

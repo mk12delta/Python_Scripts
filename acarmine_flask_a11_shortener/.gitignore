@@ -1,0 +1,13 @@
+# The repo-level .gitignore ignores everything except .py files.
+# This Flask project also needs its templates, static files, and data file.
+!.gitignore
+!*.html
+!*.css
+!*.js
+!*.svg
+!*.png
+!*.jpg
+!urls.txt
+
+# PyCharm project settings
+.idea/
